@@ -55,232 +55,70 @@ pipeline or shipping the React frontend on top of it.
 
 <h2>⚔️ All Of My Skills</h2>
 
-<table width="100%" style="width:100%; table-layout:fixed; border-collapse:collapse;">
+<h3>🎨 Frontend</h3>
 
-<tr>
+<p>
+<img src="https://skillicons.dev/icons?i=js" width="28" height="28" alt="JavaScript" title="JavaScript"/>&nbsp;JavaScript&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=ts" width="28" height="28" alt="TypeScript" title="TypeScript"/>&nbsp;TypeScript&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=html" width="28" height="28" alt="HTML5" title="HTML5"/>&nbsp;HTML5&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=css" width="28" height="28" alt="CSS3" title="CSS3"/>&nbsp;CSS3&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=react" width="28" height="28" alt="React" title="React"/>&nbsp;React&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="28" height="28" alt="Next.js" title="Next.js"/>&nbsp;Next.js&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=tailwind" width="28" height="28" alt="Tailwind CSS" title="Tailwind CSS"/>&nbsp;Tailwind CSS
+</p>
 
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=js" width="42" height="42" alt="JavaScript"/><br/>
-<sub>JavaScript</sub>
-</td>
+<h3>⚙️ Backend</h3>
 
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=ts" width="42" height="42" alt="TypeScript"/><br/>
-<sub>TypeScript</sub>
-</td>
+<p>
+<img src="https://skillicons.dev/icons?i=py" width="28" height="28" alt="Python" title="Python"/>&nbsp;Python&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=java" width="28" height="28" alt="Java" title="Java"/>&nbsp;Java&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=cs" width="28" height="28" alt="C#" title="C#"/>&nbsp;C#&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=go" width="28" height="28" alt="Go" title="Go"/>&nbsp;Go&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=nodejs" width="28" height="28" alt="Node.js" title="Node.js"/>&nbsp;Node.js&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=fastapi" width="28" height="28" alt="FastAPI" title="FastAPI"/>&nbsp;FastAPI&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=dotnet" width="28" height="28" alt=".NET Core" title=".NET Core"/>&nbsp;.NET Core&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=spring" width="28" height="28" alt="Spring Boot" title="Spring Boot"/>&nbsp;Spring Boot&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=nestjs" width="28" height="28" alt="NestJS" title="NestJS"/>&nbsp;NestJS&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=graphql" width="28" height="28" alt="GraphQL" title="GraphQL"/>&nbsp;GraphQL
+</p>
 
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=py" width="42" height="42" alt="Python"/><br/>
-<sub>Python</sub>
-</td>
+<h3>🛒 CMS</h3>
 
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=java" width="42" height="42" alt="Java"/><br/>
-<sub>Java</sub>
-</td>
+<p>
+<img src="https://cdn.simpleicons.org/shopify/7AB55C" width="28" height="28" alt="Shopify" title="Shopify"/>&nbsp;Shopify
+</p>
 
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=cs" width="42" height="42" alt="C#"/><br/>
-<sub>C#</sub>
-</td>
+<h3>🏗️ System Design</h3>
 
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=go" width="42" height="42" alt="Go"/><br/>
-<sub>Go</sub>
-</td>
+<p>
+<img src="https://skillicons.dev/icons?i=postgres" width="28" height="28" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;PostgreSQL&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=mongodb" width="28" height="28" alt="MongoDB" title="MongoDB"/>&nbsp;MongoDB&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=redis" width="28" height="28" alt="Redis" title="Redis"/>&nbsp;Redis&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/apachekafka/apachekafka-original.svg" width="28" height="28" alt="Kafka" title="Kafka"/>&nbsp;Kafka&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=aws" width="28" height="28" alt="AWS" title="AWS"/>&nbsp;AWS&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=azure" width="28" height="28" alt="Azure" title="Azure"/>&nbsp;Azure&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=gcp" width="28" height="28" alt="Google Cloud" title="Google Cloud"/>&nbsp;Google Cloud&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=docker" width="28" height="28" alt="Docker" title="Docker"/>&nbsp;Docker&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=kubernetes" width="28" height="28" alt="Kubernetes" title="Kubernetes"/>&nbsp;Kubernetes&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=terraform" width="28" height="28" alt="Terraform" title="Terraform"/>&nbsp;Terraform
+</p>
 
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=html" width="42" height="42" alt="HTML5"/><br/>
-<sub>HTML5</sub>
-</td>
+<h3>🧩 Other</h3>
 
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=css" width="42" height="42" alt="CSS3"/><br/>
-<sub>CSS3</sub>
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=react" width="42" height="42" alt="React"/><br/>
-<sub>React</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="42" height="42" alt="Next.js"/><br/>
-<sub>Next.js</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=tailwind" width="42" height="42" alt="Tailwind CSS"/><br/>
-<sub>Tailwind CSS</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=nodejs" width="42" height="42" alt="Node.js"/><br/>
-<sub>Node.js</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=fastapi" width="42" height="42" alt="FastAPI"/><br/>
-<sub>FastAPI</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=dotnet" width="42" height="42" alt=".NET Core"/><br/>
-<sub>.NET Core</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=spring" width="42" height="42" alt="Spring Boot"/><br/>
-<sub>Spring Boot</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=nestjs" width="42" height="42" alt="NestJS"/><br/>
-<sub>NestJS</sub>
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center" width="12.5%">
-<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/openai.svg" width="42" height="42" alt="OpenAI"/><br/>
-<sub>OpenAI</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="42" height="42" alt="Claude"/><br/>
-<sub>Claude</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" width="42" height="42" alt="Gemini"/><br/>
-<sub>Gemini</sub>
-</td>
-
-<td align="center" width="12.5%">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elasticsearch/elasticsearch-original.svg"
-       width="42" height="42" alt="RAG"/><br/>
-  <sub>RAG</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=postgres" width="42" height="42" alt="PostgreSQL"/><br/>
-<sub>PostgreSQL</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=mongodb" width="42" height="42" alt="MongoDB"/><br/>
-<sub>MongoDB</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=redis" width="42" height="42" alt="Redis"/><br/>
-<sub>Redis</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/apachekafka/apachekafka-original.svg" width="42" height="42" alt="Kafka"/><br/>
-<sub>Kafka</sub>
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=aws" width="42" height="42" alt="AWS"/><br/>
-<sub>AWS</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=azure" width="42" height="42" alt="Azure"/><br/>
-<sub>Azure</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=gcp" width="42" height="42" alt="Google Cloud"/><br/>
-<sub>Google Cloud</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=docker" width="42" height="42" alt="Docker"/><br/>
-<sub>Docker</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=kubernetes" width="42" height="42" alt="Kubernetes"/><br/>
-<sub>Kubernetes</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=terraform" width="42" height="42" alt="Terraform"/><br/>
-<sub>Terraform</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=githubactions" width="42" height="42" alt="GitHub Actions"/><br/>
-<sub>GitHub Actions</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/azuredevops/azuredevops-original.svg" width="42" height="42" alt="Azure DevOps"/><br/>
-<sub>Azure DevOps</sub>
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=graphql" width="42" height="42" alt="GraphQL"/><br/>
-<sub>GraphQL</sub>
-</td>
-
-<td align="center" width="12.5%">
-  <img src="https://cdn.simpleicons.org/shopify/7AB55C"
-       width="42" height="42" alt="Shopify"/><br/>
-  <sub>Shopify</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=git" width="42" height="42" alt="Git"/><br/>
-<sub>Git</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=linux" width="42" height="42" alt="Linux"/><br/>
-<sub>Linux</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=jest" width="42" height="42" alt="Jest"/><br/>
-<sub>Jest</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://skillicons.dev/icons?i=postman" width="42" height="42" alt="Postman"/><br/>
-<sub>Postman</sub>
-</td>
-
-<td align="center" width="12.5%">
-<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/cursor.svg" width="42" height="42" alt="Cursor"/><br/>
-<sub>Cursor</sub>
-</td>
-
-<td align="center" width="12.5%">
-  <img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF"
-       width="42" height="42" alt="GitHub Copilot"/><br/>
-  <sub>GitHub Copilot</sub>
-</td>
-
-</tr>
-
-</table>
+<p>
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/openai.svg" width="28" height="28" alt="OpenAI" title="OpenAI"/>&nbsp;OpenAI&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="28" height="28" alt="Claude" title="Claude"/>&nbsp;Claude&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" width="28" height="28" alt="Gemini" title="Gemini"/>&nbsp;Gemini&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elasticsearch/elasticsearch-original.svg" width="28" height="28" alt="RAG" title="RAG"/>&nbsp;RAG&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=githubactions" width="28" height="28" alt="GitHub Actions" title="GitHub Actions"/>&nbsp;GitHub Actions&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/azuredevops/azuredevops-original.svg" width="28" height="28" alt="Azure DevOps" title="Azure DevOps"/>&nbsp;Azure DevOps&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=git" width="28" height="28" alt="Git" title="Git"/>&nbsp;Git&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=linux" width="28" height="28" alt="Linux" title="Linux"/>&nbsp;Linux&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=jest" width="28" height="28" alt="Jest" title="Jest"/>&nbsp;Jest&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=postman" width="28" height="28" alt="Postman" title="Postman"/>&nbsp;Postman&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/cursor.svg" width="28" height="28" alt="Cursor" title="Cursor"/>&nbsp;Cursor&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" width="28" height="28" alt="GitHub Copilot" title="GitHub Copilot"/>&nbsp;GitHub Copilot
+</p>
 
 
 <!-- ========================================= -->
