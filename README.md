@@ -85,15 +85,17 @@ pipeline or shipping the React frontend on top of it.
 <h3>🛒 CMS</h3>
 
 <p>
-<img src="https://cdn.simpleicons.org/shopify/7AB55C" width="28" height="28" alt="Shopify" title="Shopify"/>&nbsp;Shopify
+<img src="https://cdn.simpleicons.org/shopify/7AB55C" width="28" height="28" alt="Shopify" title="Shopify"/>&nbsp;Shopify&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=wordpress" width="28" height="28" alt="WordPress" title="WordPress"/>&nbsp;WordPress&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/woocommerce/woocommerce-original.svg" width="28" height="28" alt="WooCommerce" title="WooCommerce"/>&nbsp;WooCommerce&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/magento/magento-original.svg" width="28" height="28" alt="Magento" title="Magento"/>&nbsp;Magento&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=symfony" width="28" height="28" alt="Symfony" title="Symfony"/>&nbsp;Symfony&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=webflow" width="28" height="28" alt="Webflow" title="Webflow"/>&nbsp;Webflow
 </p>
 
 <h3>🏗️ System Design</h3>
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres" width="28" height="28" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;PostgreSQL&nbsp;&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=mongodb" width="28" height="28" alt="MongoDB" title="MongoDB"/>&nbsp;MongoDB&nbsp;&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=redis" width="28" height="28" alt="Redis" title="Redis"/>&nbsp;Redis&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/apachekafka/apachekafka-original.svg" width="28" height="28" alt="Kafka" title="Kafka"/>&nbsp;Kafka&nbsp;&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=aws" width="28" height="28" alt="AWS" title="AWS"/>&nbsp;AWS&nbsp;&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=azure" width="28" height="28" alt="Azure" title="Azure"/>&nbsp;Azure&nbsp;&nbsp;&nbsp;
@@ -106,6 +108,9 @@ pipeline or shipping the React frontend on top of it.
 <h3>🧩 Other</h3>
 
 <p>
+<img src="https://skillicons.dev/icons?i=postgres" width="28" height="28" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;PostgreSQL&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=mongodb" width="28" height="28" alt="MongoDB" title="MongoDB"/>&nbsp;MongoDB&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=redis" width="28" height="28" alt="Redis" title="Redis"/>&nbsp;Redis&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/openai.svg" width="28" height="28" alt="OpenAI" title="OpenAI"/>&nbsp;OpenAI&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="28" height="28" alt="Claude" title="Claude"/>&nbsp;Claude&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" width="28" height="28" alt="Gemini" title="Gemini"/>&nbsp;Gemini&nbsp;&nbsp;&nbsp;
